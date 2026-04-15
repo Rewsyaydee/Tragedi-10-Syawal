@@ -1,6 +1,7 @@
 # Tragedi 10 Syawal - Perjalanan Yang Tak Terduga
 
 Sebuah pengalaman peribadi yang dikongsi melalui website interaktif dengan gaya visual yang unik.
+Link : https://rewsyaydee.github.io/Tragedi-10-Syawal/
 
 ## 📖 Tentang Projek
 
